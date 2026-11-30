@@ -44,3 +44,21 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
 | 2026-11-13 | — | S11 bot expansion of BCO-DMO and ReDATA aggregates into about 35 DataCite entries | declined/deferred by panel |
 | 2026-11-13 | — | S10 print-resolution press JPGs and repo-hosted CV PDF | declined/deferred by panel |
 | 2026-11-13 | — | E12(a) GoatCounter analytics | declined/deferred by panel |
+| 2026-11-30 | 1 | Fix the malformed-hash crash and mark non-English entries with lang | proposed |
+| 2026-11-30 | 2 | Touch and pointer hygiene (hover guards, :active, back-to-top clearance) | proposed |
+| 2026-11-30 | 3 | Phone publication controls: sticky search plus collapsible Filters panel | proposed |
+| 2026-11-30 | 4 | Histogram as one tab stop with arrow keys and bigger touch targets | proposed |
+| 2026-11-30 | 5 | Shared 'ledger' dl component for About; left-aligned prose on phones | proposed |
+| 2026-11-30 | 6 | 'Introductions' kit: bios with Copy buttons, pronunciation, ask-me-about topics | proposed |
+| 2026-11-30 | 7 | Move the team into data.js and render it as a semantic list | proposed |
+| 2026-11-30 | 8 | Type polish: metric-matched Cormorant fallback, text-wrap, lining numerals | proposed |
+| 2026-11-30 | 9 | Hero audience-routing links (no numbers strip) | proposed |
+| 2026-11-30 | 10 | Fresh static metadata: sitemap lastmod from lastUpdated, social meta | proposed |
+| 2026-11-30 | — | D6 light colour scheme with toggle | declined/deferred by panel |
+| 2026-11-30 | — | E4 Trusted Types via meta CSP | declined/deferred by panel |
+| 2026-11-30 | — | E6 content-visibility / render-skip bundle | declined/deferred by panel |
+| 2026-11-30 | — | S3 runtime-generated JSON-LD graph | declined/deferred by panel |
+| 2026-11-30 | — | S2 bulk collaborators.csv (bib alone may return) | declined/deferred by panel |
+| 2026-11-30 | — | S5 programs and deadlines table | declined/deferred by panel |
+| 2026-11-30 | — | E3 CLS hardening bundle (claims did not hold) | declined/deferred by panel |
+| 2026-11-30 | — | S4 evidence-hub cards (only a See-all link slice viable) | declined/deferred by panel |
