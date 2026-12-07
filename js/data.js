@@ -19,7 +19,7 @@
    Use *asterisks* for italics in titles (e.g. species names).
 */
 
-const lastUpdated = "2026-11-13";
+const lastUpdated = "2026-12-07";
 
 /* Google Scholar metrics — update by hand; hidden automatically if older than 12 months */
 const metrics = {asOf:"2026-04-14", source:"Google Scholar", citations:2631, h:27, i10:56};
@@ -49,12 +49,12 @@ const completedProjects = [
 ];
 
 const pubs = [
-  {n:73,y:2026,t:"Phosphorus limitation shifts cellular phosphorus allocation toward polyphosphate by depleting other phosphorus pools in Synechococcus",a:"Filella, A., Segura-Noguera, M., Gomez-Buckley, A., Carini, P., Diaz, J.M., and S. Duhamel",j:"The ISME Journal, wrag285",doi:"10.1093/ismejo/wrag285",tags:["phosphorus"]},
+  {n:73,y:2026,t:"Phosphorus limitation shifts cellular phosphorus allocation toward polyphosphate by depleting other phosphorus pools in Synechococcus",a:"Filella, A., Segura-Noguera, M., Gomez-Buckley, A., Carini, P., Diaz, J.M., and S. Duhamel",j:"The ISME Journal, wrag285",doi:"10.1093/ismejo/wrag285",oa:"https://doi.org/10.1093/ismejo/wrag285",tags:["phosphorus"]},
   {n:72,y:2026,t:"Global compilation of in situ particulate organic carbon, nitrogen, and phosphorus concentrations in coastal and open ocean waters",a:"Fumenia, A., Loisel, H., Moutin, T., et al. including S. Duhamel",j:"Scientific Data",doi:"10.1038/s41597-026-08413-7",oa:"https://doi.org/10.1038/s41597-026-08413-7",tags:["marine"]},
   {n:71,y:2026,t:"A global oceanic dataset of dissolved organophosphate esters",a:"Waggoner, E.M., Frost, C., and S. Duhamel",j:"Scientific Data, 13: 1549",doi:"10.1038/s41597-026-07868-y",oa:"https://doi.org/10.1038/s41597-026-07868-y",tags:["phosphorus","student"]},
   {n:70,y:2026,t:"Microbial dispersal from a hyperactive sandsheet in the Icelandic Highland",a:"Hadland, N.K., Hamilton, C.W., Schroedl, P., Calabrese, F., Marlow, J., and S. Duhamel",j:"Science of The Total Environment, 1025: 181659",doi:"10.1016/j.scitotenv.2026.181659",tags:["astrobiology","student"]},
   {n:69,y:2025,t:"Three eruptions at the Fagradalsfjall Volcano in Iceland show rapid and predictable microbial community establishment",a:"Hadland, N.K., Hamilton, C.W., Björnsdóttir, S.H., and S. Duhamel",j:"Communications Biology, 8: 1657",doi:"10.1038/s42003-025-09044-1",oa:"https://doi.org/10.1038/s42003-025-09044-1",tags:["astrobiology","student"]},
-  {n:68,y:2025,t:"The microbial phosphorus cycle in aquatic ecosystems",a:"Duhamel, S.",j:"Nature Reviews Microbiology, 1–17",doi:"10.1038/s41579-024-01119-w",tags:["phosphorus","first","invited"]},
+  {n:68,y:2025,t:"The microbial phosphorus cycle in aquatic ecosystems",a:"Duhamel, S.",j:"Nature Reviews Microbiology, 23(4): 239–255",doi:"10.1038/s41579-024-01119-w",tags:["phosphorus","first","invited"]},
   {n:67,y:2024,t:"Adaptive responses of cyanobacteria to phosphate limitation: a focus on marine diazotrophs",a:"Caille, C., Duhamel, S., Latifi, A., and S. Rabouille",j:"Environmental Microbiology, 26(12), e70023",doi:"10.1111/1462-2920.70023",oa:"https://doi.org/10.1111/1462-2920.70023",tags:["phosphorus"]},
   {n:66,y:2024,t:"Dissolved organic phosphorus utilization by marine Synechococcus",a:"Waggoner, E.M., Diaz, J.M., Djaoudi, K., and S. Duhamel",j:"FEMS Microbiology Ecology, 100(9), fiae099",doi:"10.1093/femsec/fiae099",oa:"https://doi.org/10.1093/femsec/fiae099",tags:["phosphorus","student"]},
   {n:65,y:2024,t:"Transcriptomics reveal a unique phago-mixotrophic response to low nutrient concentrations in Pterosperma cristatum",a:"Charvet, S., Bock, N.A., Kim, E., and S. Duhamel",j:"ISME Communications, 4(1): ycae083",doi:"10.1093/ismeco/ycae083",oa:"https://doi.org/10.1093/ismeco/ycae083",tags:["mixotrophy"]},
