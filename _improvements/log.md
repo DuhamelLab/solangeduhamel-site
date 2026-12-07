@@ -44,3 +44,21 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
 | 2026-11-13 | — | S11 bot expansion of BCO-DMO and ReDATA aggregates into about 35 DataCite entries | declined/deferred by panel |
 | 2026-11-13 | — | S10 print-resolution press JPGs and repo-hosted CV PDF | declined/deferred by panel |
 | 2026-11-13 | — | E12(a) GoatCounter analytics | declined/deferred by panel |
+| 2026-12-07 | 1 | Harden the router and show a visible load-error state | proposed |
+| 2026-12-07 | 2 | Freshness and identity metadata, validated by the bot's own check | proposed |
+| 2026-12-07 | 3 | Browser smoke test in CI (report-only first) | proposed |
+| 2026-12-07 | 4 | Publication histogram: keyboard and touch fix, plus a collapsible mobile filter bar | proposed |
+| 2026-12-07 | 5 | Hero doorway: three clear actions | proposed |
+| 2026-12-07 | 6 | Minimal accessible lightbox for fieldwork photos and the phosphorus figure | proposed |
+| 2026-12-07 | 7 | CSS hygiene and typography polish | proposed |
+| 2026-12-07 | 8 | Research Highlight evidence strips | proposed |
+| 2026-12-07 | 9 | Project ideas on the Opportunities page | proposed |
+| 2026-12-07 | 10 | Measured rendering-cost reduction | proposed |
+| 2026-12-07 | — | D2 Fieldwork effort strip | declined/deferred by panel |
+| 2026-12-07 | — | D6 Light colour scheme | declined/deferred by panel |
+| 2026-12-07 | — | S5 OpenAlex citation counts | declined/deferred by panel |
+| 2026-12-07 | — | E6 Trusted Types and removal of style-src unsafe-inline | declined/deferred by panel |
+| 2026-12-07 | — | S2 Team in data.js | declined/deferred by panel |
+| 2026-12-07 | — | S3 Generated biosketch route | declined/deferred by panel |
+| 2026-12-07 | — | D5 inline-style replacement (57 inline styles) | declined/deferred by panel |
+| 2026-12-07 | — | D4 sticky filter bar | declined/deferred by panel |
