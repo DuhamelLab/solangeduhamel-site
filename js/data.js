@@ -19,7 +19,7 @@
    Use *asterisks* for italics in titles (e.g. species names).
 */
 
-const lastUpdated = "2026-11-13";
+const lastUpdated = "2026-12-14";
 
 /* Google Scholar metrics — update by hand; hidden automatically if older than 12 months */
 const metrics = {asOf:"2026-04-14", source:"Google Scholar", citations:2631, h:27, i10:56};
@@ -49,7 +49,7 @@ const completedProjects = [
 ];
 
 const pubs = [
-  {n:73,y:2026,t:"Phosphorus limitation shifts cellular phosphorus allocation toward polyphosphate by depleting other phosphorus pools in Synechococcus",a:"Filella, A., Segura-Noguera, M., Gomez-Buckley, A., Carini, P., Diaz, J.M., and S. Duhamel",j:"The ISME Journal, wrag285",doi:"10.1093/ismejo/wrag285",tags:["phosphorus"]},
+  {n:73,y:2026,t:"Phosphorus limitation shifts cellular phosphorus allocation toward polyphosphate by depleting other phosphorus pools in Synechococcus",a:"Filella, A., Segura-Noguera, M., Gomez-Buckley, A., Carini, P., Diaz, J.M., and S. Duhamel",j:"The ISME Journal, 20(1): wrag285",doi:"10.1093/ismejo/wrag285",oa:"https://doi.org/10.1093/ismejo/wrag285",tags:["phosphorus"]},
   {n:72,y:2026,t:"Global compilation of in situ particulate organic carbon, nitrogen, and phosphorus concentrations in coastal and open ocean waters",a:"Fumenia, A., Loisel, H., Moutin, T., et al. including S. Duhamel",j:"Scientific Data",doi:"10.1038/s41597-026-08413-7",oa:"https://doi.org/10.1038/s41597-026-08413-7",tags:["marine"]},
   {n:71,y:2026,t:"A global oceanic dataset of dissolved organophosphate esters",a:"Waggoner, E.M., Frost, C., and S. Duhamel",j:"Scientific Data, 13: 1549",doi:"10.1038/s41597-026-07868-y",oa:"https://doi.org/10.1038/s41597-026-07868-y",tags:["phosphorus","student"]},
   {n:70,y:2026,t:"Microbial dispersal from a hyperactive sandsheet in the Icelandic Highland",a:"Hadland, N.K., Hamilton, C.W., Schroedl, P., Calabrese, F., Marlow, J., and S. Duhamel",j:"Science of The Total Environment, 1025: 181659",doi:"10.1016/j.scitotenv.2026.181659",tags:["astrobiology","student"]},
