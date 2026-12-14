@@ -44,3 +44,22 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
 | 2026-11-13 | — | S11 bot expansion of BCO-DMO and ReDATA aggregates into about 35 DataCite entries | declined/deferred by panel |
 | 2026-11-13 | — | S10 print-resolution press JPGs and repo-hosted CV PDF | declined/deferred by panel |
 | 2026-11-13 | — | E12(a) GoatCounter analytics | declined/deferred by panel |
+| 2026-12-14 | 1 | Harden hash/URL state parsing and permalinks | proposed |
+| 2026-12-14 | 2 | CI browser smoke gate (Playwright + axe) | proposed |
+| 2026-12-14 | 3 | SEO/findability sync (sitemap, JSON-LD, search terms) | proposed |
+| 2026-12-14 | 4 | Publications list semantics and heading outline | proposed |
+| 2026-12-14 | 5 | Research themes narrative spine | proposed |
+| 2026-12-14 | 6 | Time-aware metrics and dates | proposed |
+| 2026-12-14 | 7 | Hero action row | proposed |
+| 2026-12-14 | 8 | Cheaper page background (drop fixed attachment and noise layer) | proposed |
+| 2026-12-14 | 9 | Publication legend and "last 5 years" filter | proposed |
+| 2026-12-14 | 10 | Team page phone banner and outline fix | proposed |
+| 2026-12-14 | — | D2 About CV ledger dl | declined/deferred by panel |
+| 2026-12-14 | — | D3 Team portraits/cards | declined/deferred by panel |
+| 2026-12-14 | — | D4 Phone pubs toolbar details | declined/deferred by panel |
+| 2026-12-14 | — | D5 Auto light theme | declined/deferred by panel |
+| 2026-12-14 | — | D6 Fieldwork jump bar/details | declined/deferred by panel |
+| 2026-12-14 | — | E4 Trusted Types | declined/deferred by panel |
+| 2026-12-14 | — | E6 CSS debt pass | declined/deferred by panel |
+| 2026-12-14 | — | S1 team[] + Mentoring at a glance | declined/deferred by panel |
+| 2026-12-14 | — | S4 Talks/service/awards | declined/deferred by panel |
