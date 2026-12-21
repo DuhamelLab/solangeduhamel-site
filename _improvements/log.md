@@ -44,3 +44,21 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
 | 2026-11-13 | — | S11 bot expansion of BCO-DMO and ReDATA aggregates into about 35 DataCite entries | declined/deferred by panel |
 | 2026-11-13 | — | S10 print-resolution press JPGs and repo-hosted CV PDF | declined/deferred by panel |
 | 2026-11-13 | — | E12(a) GoatCounter analytics | declined/deferred by panel |
+| 2026-12-21 | 1 | Freshness: sitemap lastmod + sameAs/OG sync script with CI --check, plus a weekly PI review-queue issue (drafts only) | proposed |
+| 2026-12-21 | 2 | Type scale and measure pass (rem tokens, 68ch prose, inline font-size styles to classes) | proposed |
+| 2026-12-21 | 3 | Render-level CI: pinned Playwright + axe, CSP/console/third-party-request checks, size budgets (separate, non-blocking) | proposed |
+| 2026-12-21 | 4 | Hero accessibility: stop or pause the 20s portrait cycle, forced-colors fallback for the gradient h1 | proposed |
+| 2026-12-21 | 5 | No-JS banner and visible data-load-failure notice; validator floor pubs >= 70 | proposed |
+| 2026-12-21 | 6 | Back/Forward scroll and focus restoration for the hash router, plus referrer meta on index and 404 | proposed |
+| 2026-12-21 | 7 | OUTPACE video: WebVTT track, transcript, lighter encode | proposed |
+| 2026-12-21 | 8 | Publication rows: explicit DOI link and accessible Copy-link button | proposed |
+| 2026-12-21 | 9 | Move Team into data.js with list semantics (no placement field without consent) | proposed |
+| 2026-12-21 | 10 | Research themes narrative layer (3-4 PI-authored blurbs citing DOIs) | proposed |
+| 2026-12-21 | — | D1 light/paper reading mode (print-tokens-only version may return) | declined/deferred by panel |
+| 2026-12-21 | — | D2 mobile bottom action bar | declined/deferred by panel |
+| 2026-12-21 | — | D3 fieldwork log-sheet redesign (region chips only may return) | declined/deferred by panel |
+| 2026-12-21 | — | S2 funding-continuity strip | declined/deferred by panel |
+| 2026-12-21 | — | S4 awards/pub/dataset join keys | declined/deferred by panel |
+| 2026-12-21 | — | E5 Trusted Types rewrite of innerHTML sinks | declined/deferred by panel |
+| 2026-12-21 | — | D6 author truncation and tag-pill collapse | declined/deferred by panel |
+| 2026-12-21 | — | S1/E1 73-paper JSON-LD generator and E6 dataVersion sentinel | declined/deferred by panel |
